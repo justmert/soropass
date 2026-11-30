@@ -1,9 +1,9 @@
 {
-  "latestSnapshot": "matrix.2026-11-23.json",
-  "builtAt": "2026-11-23",
+  "latestSnapshot": "matrix.2026-11-30.json",
+  "builtAt": "2026-11-30",
   "cellCount": 88,
   "inputs": {
     "bcd": "bcd.2026-06-13.json",
-    "ci": "ci.2026-11-23.json"
+    "ci": "ci.2026-11-30.json"
   }
 }
