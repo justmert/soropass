@@ -266,6 +266,24 @@
       "canonicalVerified": true,
       "snapshot": "matrix.2026-12-15.json",
       "changed": true
+    },
+    {
+      "ranAt": "2026-12-21",
+      "runnerOs": "linux",
+      "bcdVersion": "8.0.0",
+      "engines": [
+        {
+          "browser": "Chromium",
+          "version": "148.0.7778.96"
+        },
+        {
+          "browser": "Edge",
+          "version": "159.0.4402.72"
+        }
+      ],
+      "canonicalVerified": true,
+      "snapshot": "matrix.2026-12-21.json",
+      "changed": true
     }
   ]
 }
